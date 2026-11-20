@@ -25,7 +25,7 @@
 <br>
 
 
-<a href="https://discord.gg/JF85vTkDyC"><img src="https://invidget.switchblade.xyz/JF85vTkDyC"></a><a href="https://matrix.to/#/#swarn-discord:chat.demonkingswarn.live"><img src="./.assets/matrix-logo.svg"></a>
+<a href="https://discord.gg/JF85vTkDyC">[DISCORD]</a> | <a href="https://fluxer.gg/2o7074X0">[FLUXER]</a>
 
 </div>
 <br>
